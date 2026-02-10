@@ -1,0 +1,1121 @@
+[
+  {
+    "doc_id": "c6adb15a-9cd3-45af-a6a3-5654bb5e5792",
+    "feedback": {
+      "status": "PASSED",
+      "errors": [],
+      "rag_reasoning": {
+        "error": "INVALID_RAG_OUTPUT",
+        "raw": "```json\n{\n  \"risk_level\": \"LOW\",\n  \"insights\": [\n    \"The transactions show a continuous bank balance with no mismatches, indicating a low risk of fraud.\",\n    \"There is a simple and straightforward transaction history with one credit and one debit, demonstrating a reasonable and expected financial behavior.\"\n  ],\n  \"reasoning\": \"The given transaction history highlights a consistent and logical flow of funds without any detected validation errors or balance discrepancies. Although the transaction history is short, there is no immediate indication of fraud or financial instability. The continuous decrease in the bank balance from 100,000 to 98,000 due to a clear debit makes it a LOW risk profile.\"\n}\n```"
+      }
+    }
+  },
+  {
+    "doc_id": "48845191-e9df-40b3-9ce3-3cffa168e813",
+    "feedback": {
+      "corrected_output": {
+        "account_number": "XXXX1234",
+        "bank_name": "HDFC Bank",
+        "transactions": [
+          {
+            "date": "2025-01-01",
+            "credit": 50000,
+            "debit": 0,
+            "balance": 100000
+          },
+          {
+            "date": "2025-01-02",
+            "credit": 0,
+            "debit": 2000,
+            "balance": 98000
+          }
+        ]
+      },
+      "reviewer_note": "Manual correction from reviewer UI"
+    }
+  },
+  {
+    "doc_id": "48845191-e9df-40b3-9ce3-3cffa168e813",
+    "feedback": {
+      "corrected_output": {
+        "status": "PASSED",
+        "errors": [],
+        "rag_reasoning": {
+          "error": "INVALID_RAG_OUTPUT",
+          "raw": "```json\n{\n  \"risk_level\": \"MEDIUM\",\n  \"insights\": [\n    \"The transaction history is short, consisting of only two transactions, which reduces confidence in the risk assessment.\",\n    \"The bank balances appear continuous and consistent between transactions, which suggests accurate record-keeping.\",\n    \"Since there are no detected validation errors, it indicates that the provided data adheres to the expected format and rules.\"\n  ],\n  \"reasoning\": [\n    \"The short transaction history limits the ability to conduct a thorough analysis of the account's activity patterns and trends over time, which raises concern.\",\n    \"The lack of balance mismatches and a continuous balance flow provide some assurance against the likelihood of fraud, favorably affecting the risk assessment.\",\n    \"The combination of continuous balances and absence of detected validation errors mitigates the risk, but the insufficient transaction history remains a significant factor, leading to a medium risk classification.\"\n  ]\n}\n```"
+        }
+      },
+      "reviewer_note": "Manual correction from reviewer UI"
+    }
+  },
+  {
+    "doc_id": "6c75bbe0-e172-4578-b5d3-f514edd98499",
+    "feedback": {
+      "corrected_output": {
+        "summary": {
+          "bank_name": "UNKNOWN_BANK",
+          "account_number": "XXXX1234",
+          "total_transactions": 86
+        },
+        "transactions": [
+          {
+            "date": "04-12-2024",
+            "debit": 0,
+            "credit": 3040,
+            "balance": 4086,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0064343121/173516/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "04-12-2024",
+            "debit": 1000,
+            "credit": 0,
+            "balance": 3086,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "243147003394",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "04-12-2024",
+            "debit": 0,
+            "credit": 135,
+            "balance": 3221,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0064451605/173698/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "04-12-2024",
+            "debit": 0,
+            "credit": 140,
+            "balance": 3361,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0064451606/173699/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "04-12-2024",
+            "debit": 0,
+            "credit": 764,
+            "balance": 4125,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0064451604/173697/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "14-12-2024",
+            "debit": 1599,
+            "credit": 0,
+            "balance": 2526,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "373071033494",
+              "payee": "ILIYAS AHMED ALLABHAK",
+              "target_bank": "KAIJSB- ICHALKARANJI"
+            }
+          },
+          {
+            "date": "15-12-2024",
+            "debit": 420,
+            "credit": 0,
+            "balance": 2106,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "499960603504",
+              "payee": "ICE CREAM PARADISE",
+              "target_bank": "HDFC BANK LTD"
+            }
+          },
+          {
+            "date": "24-12-2024",
+            "debit": 2000,
+            "credit": 0,
+            "balance": 106,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "493837293594",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "30-12-2024",
+            "debit": 0,
+            "credit": 46246,
+            "balance": 46352,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/AXBH243650011795/469091Dec/AXIS FINANCE LIMITE/"
+            }
+          },
+          {
+            "date": "31-12-2024",
+            "debit": 6000,
+            "credit": 0,
+            "balance": 40352,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "321087193664",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "01-01-2025",
+            "debit": 25000,
+            "credit": 0,
+            "balance": 15352,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "473531720015",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "01-01-2025",
+            "debit": 0,
+            "credit": 75,
+            "balance": 15427,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "SB:924010039350712:Int.Pd:01-10-2024 to 31- 12-2024"
+            }
+          },
+          {
+            "date": "04-01-2025",
+            "debit": 3000,
+            "credit": 0,
+            "balance": 12427,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "770193980045",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "06-01-2025",
+            "debit": 10000,
+            "credit": 0,
+            "balance": 2427,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "939140100065",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "08-01-2025",
+            "debit": 0,
+            "credit": 1060,
+            "balance": 3487,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0067341734/179233/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "10-01-2025",
+            "debit": 3000,
+            "credit": 0,
+            "balance": 487,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "522858000105",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "12-01-2025",
+            "debit": 120,
+            "credit": 0,
+            "balance": 367,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "682374100125",
+              "payee": "OUR LADY OF HEALTH SH",
+              "target_bank": "CANARA BANK"
+            }
+          },
+          {
+            "date": "13-01-2025",
+            "debit": 350,
+            "credit": 0,
+            "balance": 17,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "831769550135",
+              "payee": "DEEPAK BAR AND RESTAU",
+              "target_bank": "AXIS BANK"
+            }
+          },
+          {
+            "date": "20-01-2025",
+            "debit": 0,
+            "credit": 966,
+            "balance": 983,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0068267916/180730/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "22-01-2025",
+            "debit": 900,
+            "credit": 0,
+            "balance": 83,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "781109960225",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "29-01-2025",
+            "debit": 0,
+            "credit": 433,
+            "balance": 516,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0068942569/181612/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "29-01-2025",
+            "debit": 400,
+            "credit": 0,
+            "balance": 116,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "617591490295",
+              "payee": "JOEL MADAKATTI",
+              "target_bank": "STATE BANK OF INDIA"
+            }
+          },
+          {
+            "date": "30-01-2025",
+            "debit": 0,
+            "credit": 46246,
+            "balance": 46362,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/AXBH250300012006/46909 1 Jan/AXIS FINANCE LIMITE/"
+            }
+          },
+          {
+            "date": "30-01-2025",
+            "debit": 320,
+            "credit": 0,
+            "balance": 46042,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "728441830305",
+              "payee": "SOMANATH MEDICAL AND",
+              "target_bank": "YES BANK LIMITED YBS"
+            }
+          },
+          {
+            "date": "31-01-2025",
+            "debit": 26000,
+            "credit": 0,
+            "balance": 20042,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "754929950315",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "01-02-2025",
+            "debit": 4000,
+            "credit": 0,
+            "balance": 16042,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "ATM-CASH- AXIS/BECN181109/7421/010225/HUBLI"
+            }
+          },
+          {
+            "date": "03-02-2025",
+            "debit": 4000,
+            "credit": 0,
+            "balance": 12042,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "115736360345",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "04-02-2025",
+            "debit": 5000,
+            "credit": 0,
+            "balance": 7042,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "203706220355",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "05-02-2025",
+            "debit": 0,
+            "credit": 3250,
+            "balance": 10292,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0069698064/182619/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "06-02-2025",
+            "debit": 0,
+            "credit": 899,
+            "balance": 11191,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0069917117/183447/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "07-02-2025",
+            "debit": 10000,
+            "credit": 0,
+            "balance": 1191,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "546953150385",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "12-02-2025",
+            "debit": 1000,
+            "credit": 0,
+            "balance": 191,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "127488860435",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "17-02-2025",
+            "debit": 0,
+            "credit": 1365,
+            "balance": 1556,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0070732894/184805/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "18-02-2025",
+            "debit": 1500,
+            "credit": 0,
+            "balance": 56,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "751647260495",
+              "payee": "KOLARI SARITA SHRIKAN",
+              "target_bank": "THE S S K CO OPERATI"
+            }
+          },
+          {
+            "date": "27-02-2025",
+            "debit": 0,
+            "credit": 46246,
+            "balance": 46302,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/AXBH250580022048/469091Feb/AXIS FINANCE LIMITE/"
+            }
+          },
+          {
+            "date": "28-02-2025",
+            "debit": 5000,
+            "credit": 0,
+            "balance": 41302,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "843063840595",
+              "payee": "KONDAJOGULA SHANTHI",
+              "target_bank": "CANARA BANK"
+            }
+          },
+          {
+            "date": "01-03-2025",
+            "debit": 20000,
+            "credit": 0,
+            "balance": 21302,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "124884390605",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "02-03-2025",
+            "debit": 2000,
+            "credit": 0,
+            "balance": 19302,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "232058250615",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "03-03-2025",
+            "debit": 656,
+            "credit": 0,
+            "balance": 18646,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "CreditCard Payment XXXX 6282 Ref#ZDH1KOXU0O6B75"
+            }
+          },
+          {
+            "date": "03-03-2025",
+            "debit": 10000,
+            "credit": 0,
+            "balance": 8646,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "322853690625",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "04-03-2025",
+            "debit": 5500,
+            "credit": 0,
+            "balance": 3146,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "418393420635",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "05-03-2025",
+            "debit": 2000,
+            "credit": 0,
+            "balance": 1146,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "548659100645",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "05-03-2025",
+            "debit": 0,
+            "credit": 3785,
+            "balance": 4931,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0072620363/187574/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "06-03-2025",
+            "debit": 0,
+            "credit": 540,
+            "balance": 5471,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0072661756/187695/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "06-03-2025",
+            "debit": 0,
+            "credit": 320,
+            "balance": 5791,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0072661757/187696/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "06-03-2025",
+            "debit": 0,
+            "credit": 894,
+            "balance": 6685,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0072661758/187697/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "08-03-2025",
+            "debit": 6000,
+            "credit": 0,
+            "balance": 685,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "861148760675",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "13-03-2025",
+            "debit": 600,
+            "credit": 0,
+            "balance": 85,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "459847800725",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "17-03-2025",
+            "debit": 0,
+            "credit": 360,
+            "balance": 445,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0073845263/189540/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "17-03-2025",
+            "debit": 0,
+            "credit": 273,
+            "balance": 718,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0073845262/189539/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "20-03-2025",
+            "debit": 700,
+            "credit": 0,
+            "balance": 18,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "282883380795",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "24-03-2025",
+            "debit": 0,
+            "credit": 1136,
+            "balance": 1154,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0074483436/190618/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "29-03-2025",
+            "debit": 0,
+            "credit": 46246,
+            "balance": 47400,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/AXBH250870048841/469091Mar/AXIS FINANCE LIMITE/"
+            }
+          },
+          {
+            "date": "29-03-2025",
+            "debit": 17000,
+            "credit": 0,
+            "balance": 30400,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "347473660885",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "31-03-2025",
+            "debit": 2587,
+            "credit": 0,
+            "balance": 27813,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "CreditCard Payment XXXX 6282 Ref#EVW67GKKFSVTF5"
+            }
+          },
+          {
+            "date": "31-03-2025",
+            "debit": 17000,
+            "credit": 0,
+            "balance": 10813,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "549484900905",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "31-03-2025",
+            "debit": 0,
+            "credit": 39,
+            "balance": 10852,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "SB:924010039350712:Int.Pd:01-01-2025 to 31- 03-2025"
+            }
+          },
+          {
+            "date": "03-04-2025",
+            "debit": 10000,
+            "credit": 0,
+            "balance": 852,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "895755230935",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "07-04-2025",
+            "debit": 150,
+            "credit": 0,
+            "balance": 702,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "404757620975",
+              "payee": "SM MIRJANKAR & CO",
+              "target_bank": "YES BANK LIMITED YBS"
+            }
+          },
+          {
+            "date": "07-04-2025",
+            "debit": 100,
+            "credit": 0,
+            "balance": 602,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "405457990975",
+              "payee": "DEEPAK C BADDI",
+              "target_bank": "YES BANK LIMITED YBS"
+            }
+          },
+          {
+            "date": "07-04-2025",
+            "debit": 60,
+            "credit": 0,
+            "balance": 542,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": true,
+              "utr": "406310770975",
+              "payee": "MANJUNATH J BELAKAR",
+              "target_bank": "YES BANK LIMITED YBS"
+            }
+          },
+          {
+            "date": "08-04-2025",
+            "debit": 0,
+            "credit": 2670,
+            "balance": 3212,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0076091766/193336/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "08-04-2025",
+            "debit": 2200,
+            "credit": 0,
+            "balance": 1012,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "467453650985",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "09-04-2025",
+            "debit": 0,
+            "credit": 479,
+            "balance": 1491,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0076316469/193871/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "10-04-2025",
+            "debit": 1000,
+            "credit": 0,
+            "balance": 491,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "652282041005",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "25-04-2025",
+            "debit": 0,
+            "credit": 546,
+            "balance": 1037,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0077689243/195760/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "25-04-2025",
+            "debit": 0,
+            "credit": 460,
+            "balance": 1497,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0077689242/195759/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "29-04-2025",
+            "debit": 1400,
+            "credit": 0,
+            "balance": 97,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "915794791195",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "30-04-2025",
+            "debit": 0,
+            "credit": 122015,
+            "balance": 122112,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/AXBH251200074024/469091Apr/AXIS FINANCE LIMITE/"
+            }
+          },
+          {
+            "date": "01-05-2025",
+            "debit": 30000,
+            "credit": 0,
+            "balance": 92112,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "195609181215",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "03-05-2025",
+            "debit": 12000,
+            "credit": 0,
+            "balance": 80112,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "413168231235",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "05-05-2025",
+            "debit": 2000,
+            "credit": 0,
+            "balance": 78112,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "609738101255",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "06-05-2025",
+            "debit": 1739,
+            "credit": 0,
+            "balance": 76373,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "CreditCard Payment XX 6282 Ref#PKCNJ8PGDODU8K"
+            }
+          },
+          {
+            "date": "08-05-2025",
+            "debit": 26000,
+            "credit": 0,
+            "balance": 50373,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "932403701285",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "10-05-2025",
+            "debit": 0,
+            "credit": 2070,
+            "balance": 52443,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0079425563/198532/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "11-05-2025",
+            "debit": 0,
+            "credit": 455,
+            "balance": 52898,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0079544675/198750/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "11-05-2025",
+            "debit": 0,
+            "credit": 900,
+            "balance": 53798,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0079544676/198751/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "11-05-2025",
+            "debit": 0,
+            "credit": 895,
+            "balance": 54693,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0079544673/198748/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "11-05-2025",
+            "debit": 0,
+            "credit": 225,
+            "balance": 54918,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0079544674/198749/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "28-05-2025",
+            "debit": 0,
+            "credit": 803,
+            "balance": 55721,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0081190255/200879/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "28-05-2025",
+            "debit": 0,
+            "credit": 904,
+            "balance": 56625,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0081231345/200993/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "28-05-2025",
+            "debit": 0,
+            "credit": 928,
+            "balance": 57553,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/CB0081231346/200994/AXIS FINANCE LIMITED- STAT/Sandeep Paulraj G/UTIB0000004"
+            }
+          },
+          {
+            "date": "30-05-2025",
+            "debit": 0,
+            "credit": 49915,
+            "balance": 107468,
+            "metadata": {
+              "method": "OTHER",
+              "is_merchant": false,
+              "payee": "IFT/AXBH251500057335/469091May/AXIS FINANCE LIMITE/"
+            }
+          },
+          {
+            "date": "31-05-2025",
+            "debit": 50000,
+            "credit": 0,
+            "balance": 57468,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "659324161515",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "31-05-2025",
+            "debit": 37000,
+            "credit": 0,
+            "balance": 20468,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "669576201515",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          },
+          {
+            "date": "02-06-2025",
+            "debit": 10000,
+            "credit": 0,
+            "balance": 10468,
+            "metadata": {
+              "method": "UPI",
+              "is_merchant": false,
+              "utr": "860669161535",
+              "payee": "SANDEEP POULRAJ GUNJ",
+              "target_bank": "UNION BANK OF INDIA"
+            }
+          }
+        ]
+      },
+      "reviewer_note": "Manual correction from reviewer UI"
+    }
+  },
+  {
+    "doc_id": "ba9c4fb8-24ac-4295-ac36-f9f37b298e5b",
+    "feedback": {
+      "corrected_output": {
+        "doc_id": "ba9c4fb8-24ac-4295-ac36-f9f37b298e5b",
+        "status": "PASSED",
+        "integrity_score": 1,
+        "validation_summary": {
+          "total_transactions": 308,
+          "error_count": 0
+        },
+        "errors": [],
+        "ai_analysis": {
+          "analysis": "All mathematical checks passed. Document integrity is high."
+        }
+      },
+      "reviewer_note": "Manual correction from reviewer UI"
+    }
+  }
+]
